@@ -1,0 +1,7 @@
+// Panacea Enfermería en Cloudflare (dueño 28-nov-2026: se muda desde Vercel). Página estática; publicar con: npx wrangler@4 deploy
+{
+  "name": "enfermeria-app",
+  "compatibility_date": "2026-11-27",
+  "routes": [{ "pattern": "enfermeria.sermedpa.com", "custom_domain": true }],
+  "assets": { "directory": "./", "not_found_handling": "single-page-application" }
+}
